@@ -165,18 +165,25 @@ HAPPY HOLIDAYS AND A PROSPEROUS NEW YEAR!  <br><br>
 </div>
 
 
-<!-- Load EmailJS first -->
+<!-- Load EmailJS library FIRST -->
 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
-<!-- Initialize EmailJS after it loads -->
+<!-- Initialize EmailJS -->
 <script>
-    emailjs.init({
-        publicKey: "vNLSYbdaIxFSZ6bny"
-    });
+    if (typeof emailjs !== "undefined") {
+        emailjs.init({
+            publicKey: "vNLSYbdaIxFSZ6bny"
+        });
+    } else {
+        console.error("EmailJS library failed to load!");
+    }
 </script>
 
-<!-- Load your own JavaScript last -->
-<script src="script.js"></script>
+<!-- Load your JavaScript LAST -->
+<script src="./script.js"></script>
+
+</body>
+</html>
 
 
 <div id="acceptancePage" class="page" style="display:none;">
