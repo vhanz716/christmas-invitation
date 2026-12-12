@@ -165,15 +165,49 @@ HAPPY HOLIDAYS AND A PROSPEROUS NEW YEAR!  <br><br>
 </div>
 
 
-<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
 
+<!-- Load EmailJS, with a backup CDN -->
 <script>
-    emailjs.init({
-        publicKey: "vNLSYbdaIxFSZ6bny"
-    });
-</script>
+(function () {
+    const urls = [
+        "https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js",
+        "https://unpkg.com/@emailjs/browser@4/dist/email.min.js"
+    ];
 
-<script src="script.js"></script>
+    function loadEmailJS(index) {
+        if (index >= urls.length) {
+            document.getElementById("sendingMessage").textContent =
+                "Unable to load EmailJS. Please check your internet connection.";
+            return;
+        }
+
+        const library = document.createElement("script");
+        library.src = urls[index];
+
+        library.onload = function () {
+            emailjs.init({
+                publicKey: "vNLSYbdaIxFSZ6bny"
+            });
+
+            // Load your JavaScript only after EmailJS is ready
+            const app = document.createElement("script");
+            app.src = "./script.js";
+            document.body.appendChild(app);
+        };
+
+        library.onerror = function () {
+            loadEmailJS(index + 1);
+        };
+
+        document.head.appendChild(library);
+    }
+
+    loadEmailJS(0);
+})();
+</script>
+</body>
+</html>
+
 
 
 <div id="acceptancePage" class="page" style="display:none;">
