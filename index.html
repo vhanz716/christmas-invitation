@@ -165,25 +165,15 @@ HAPPY HOLIDAYS AND A PROSPEROUS NEW YEAR!  <br><br>
 </div>
 
 
-<!-- Load EmailJS library FIRST -->
-<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
 
-<!-- Initialize EmailJS -->
 <script>
-    if (typeof emailjs !== "undefined") {
-        emailjs.init({
-            publicKey: "vNLSYbdaIxFSZ6bny"
-        });
-    } else {
-        console.error("EmailJS library failed to load!");
-    }
+    emailjs.init({
+        publicKey: "vNLSYbdaIxFSZ6bny"
+    });
 </script>
 
-<!-- Load your JavaScript LAST -->
-<script src="./script.js"></script>
-
-</body>
-</html>
+<script src="script.js"></script>
 
 
 <div id="acceptancePage" class="page" style="display:none;">
