@@ -1,0 +1,232 @@
+<link rel="stylesheet" href="style.css">
+<!-- ========================= -->
+<!-- PAGE 1: QUESTIONNAIRE -->
+<!-- ========================= -->
+
+<!-- QUESTIONNAIRE -->
+<div id="page1" class="page">
+  <div class="question-card">
+    <h1> Christmas Party </h1>
+    <p>Please answer all questions before opening your invitation!</p>
+
+    <div class="progress">
+      <div id="progressBar"></div>
+    </div>
+    <p id="questionNumber">Question 1 of 7</p>
+
+    <!-- NAME -->
+    <div class="step active">
+      <h3>Please Fill Out Your Name?</h3>
+      <input id="guestName" type="text"
+        placeholder="Enter your name..." required>
+    </div>
+
+    <!-- QUESTION 1 -->
+    <div class="step">
+      <h3>1. What are your thoughts about this incoming Christmas?</h3>
+      <textarea id="q1" placeholder="Write your answer..." required></textarea>
+    </div>
+
+    <!-- QUESTION 2 -->
+    <div class="step">
+      <h3>2. What are your wish/s here in Christmas Party?</h3>
+      <textarea id="q2" placeholder="Write your wishes..." required></textarea>
+    </div>
+
+    <!-- QUESTION 3 -->
+    <div class="step">
+      <h3>3. What are you most excited about during our Christmas Party?</h3>
+      <label><input type="radio" name="q3" value="Exchange gifts"> A. Exchange gifts</label>
+      <label><input type="radio" name="q3" value="Eating delicious food"> B. Eating delicious food</label>
+      <label><input type="radio" name="q3" value="Playing games"> C. Playing games</label>
+      <label><input type="radio" name="q3" value="Spending time with friends"> D. Spending time with friends</label>
+    </div>
+
+    <!-- QUESTION 4 -->
+    <div class="step">
+      <h3>4. What is your wish for this Christmas Party?</h3>
+      <label><input type="radio" name="q4" value="More fun activities"> A. More fun activities</label>
+      <label><input type="radio" name="q4" value="Amazing prizes"> B. Amazing prizes</label>
+      <label><input type="radio" name="q4" value="Delicious food"> C. Delicious food</label>
+      <label><input type="radio" name="q4" value="Unforgettable memories"> D. Unforgettable memories</label>
+    </div>
+
+    <!-- QUESTION 5 -->
+    <div class="step">
+      <h3>5. What activity would you like to have during the party?</h3>
+      <label><input type="radio" name="q5" value="Karaoke"> A. Karaoke</label>
+      <label><input type="radio" name="q5" value="Dance competition"> B. Dance competition</label>
+      <label><input type="radio" name="q5" value="Parlor games"> C. Parlor games</label>
+      <label><input type="radio" name="q5" value="Gift exchange"> D. Gift exchange</label>
+    </div>
+
+    <!-- QUESTION 6 -->
+    <div class="step">
+      <h3>6. How would you describe your Christmas spirit this year?</h3>
+      <label><input type="radio" name="q6" value="Very excited!"> A. Very excited!</label>
+      <label><input type="radio" name="q6" value="Happy and grateful"> B. Happy and grateful</label>
+      <label><input type="radio" name="q6" value="Relaxed and chill"> C. Relaxed and chill</label>
+      <label><input type="radio" name="q6" value="Just going with the flow"> D. Just going with the flow</label>
+    </div>
+
+    <p id="errorMessage"></p>
+
+    <div class="navigation">
+      <button id="backBtn" onclick="previousStep()" style="display:none">Back</button>
+      <button id="nextBtn" onclick="nextStep()">Next ➜</button>
+      <button id="finishBtn" onclick="submitAnswers()" style="display:none">Finish ❤️</button>
+    </div>
+
+    <p id="sendingMessage"></p>
+  </div>
+</div>
+
+
+<!-- CHRISTMAS INVITATION -->
+<div id="page2" class="page" style="display:none;">
+
+<center><div style="background: url('https://i.pinimg.com/736x/1e/95/1a/1e951aa2123fb3ceec69262480715ed5.jpg');background-position:center;width:500px;padding: 20px;border-radius:10px;border: solid 3px #89103A;margin-auto"><div style="background: #F3E6DD;padding:10px 20px;margin: auto; text-align:center;border-radius:10px;border: solid 3px #89103A;font-family: Georgia'; font-size: 12px"><br><center>
+<img src="https://see.fontimg.com/api/rf5/voDy/OGI5MzBkMzU5MDlmNGJmMDg2MjMwOWI1ZTczOTgxZjMudHRm/VGhlIENlbGVicmF0aW9uIQ/learning-curve-bold.png?r=fs&h=102&w=1500&fg=720734&bg=FFFFFF&tb=1&s=68" style="width:300px"><br>
+<div style="font-size:20px;line-height:1.5;font-style:italic;color:#89103A;text-align:center"><b> A SPECIAL CHRISTMAS PARTY INVITATION 
+
+YOU ARE CORDIALLY INVITED!
+
+Ho! Ho! Ho! Merry Christmas! "</b></div><br>
+
+The most wonderful and magical time of the year is finally approaching! The season of love, joy, kindness, giving, and togetherness is once again upon us. Christmas is a special time when we get to appreciate the people around us, share happiness, strengthen friendships, and create beautiful memories that we will cherish for a lifetime.<br><br>
+With the spirit of Christmas filling our hearts, we would like to warmly invite you to join us for a wonderful and unforgettable Christmas Party celebration! This special occasion is all about bringing people together, enjoying each other's company, sharing laughter, and making every moment meaningful.<br><br>
+Get ready to experience a celebration filled with excitement, entertainment, fun activities, exciting games, delicious food, wonderful surprises, and plenty of unforgettable moments! Whether you come to enjoy the games, spend time with friends, share stories, take pictures, or simply enjoy the Christmas atmosphere, we promise that this celebration will be a moment worth remembering.
+
+Christmas reminds us that happiness does not always come from expensive gifts or grand celebrations. Sometimes, the simplest moments become the most meaningful ones. A genuine smile, a heartfelt conversation, shared laughter, and the presence of people who make our days brighter are already beautiful gifts worth celebrating.<br><br>As we gather together this Christmas, let us take a moment to appreciate everything we have experienced throughout the year. Let us be thankful for the challenges that made us stronger, the experiences that taught us valuable lessons, the friendships that gave us happiness, and the memories that made this year special.
+  May this celebration become an opportunity to forget our worries for a while, leave our stress behind, and enjoy the happiness that this season brings. Let us welcome one another with kindness, respect, positivity, and open hearts. Most importantly, let us remember that the true meaning of Christmas is not simply found in the decorations, presents, or celebrations, but in the love and happiness we share with one another.<br><br>
+So, wear your biggest smile, bring your best energy, prepare your festive spirit, and get ready to celebrate! Whether you're feeling excited about the games, looking forward to the food, or simply excited to spend time with everyone, your presence will surely add something special to this occasion.<br><br>
+We encourage everyone to participate, enjoy every activity, make new memories, capture beautiful moments, and spread the happiness that makes Christmas such a wonderful season. Let's make every laugh louder, every moment brighter, and every memory more meaningful.<br><br>
+Remember, this is not just another ordinary gathering. This is a celebration of friendship, appreciation, happiness, and the beautiful spirit of Christmas. It is a chance to come together as one, share positive energy, and create memories that we can look back on with smiles even after the holiday season has passed.
+
+We sincerely hope that you can join us and become part of this special celebration. Your presence matters, your happiness is welcome, and your participation will make this Christmas Party even more memorable.<br><br>
+  Let us come together to celebrate the spirit of Christmas, share laughter, enjoy delicious food, exchange gifts, and create wonderful memories that we will cherish for a long time. This celebration is not just about having fun, but also about strengthening friendships, spreading kindness, and appreciating the people who make every moment special.<br><br>
+  May this Christmas Party bring us closer together and fill our hearts with joy, love, peace, and gratitude. Let us forget our worries for a while, enjoy every moment, and make this occasion one to remember. We would be truly happy and grateful to have you celebrate with us.<br><br>
+
+Your presence will surely make our gathering more complete and our celebration even more unforgettable. We are excited to share this wonderful occasion with everyone, and we sincerely look forward to seeing you there.<br><br>
+Once again, you are warmly invited to join us in celebrating this special Christmas Party. We hope to see you and celebrate together!<br><br>
+May your Christmas be filled with endless blessings, peaceful moments, genuine happiness, and beautiful memories. May the coming year bring new opportunities, greater achievements, stronger friendships, and countless reasons to smile.<br><br>
+
+Let's celebrate the season of giving, the magic of togetherness, and the happiness of being with one another!
+
+ THE HOLIDAY SPIRIT IS CALLING! 
+
+ COME AND CELEBRATE WITH US! 
+
+ Let's eat, laugh, play, enjoy, and make memories together!
+
+ YOUR PRESENCE WILL MAKE THIS CELEBRATION COMPLETE.
+
+We can't wait to celebrate this wonderful occasion with you!
+
+MERRY CHRISTMAS, EVERYONE! 
+
+May your days be merry, your hearts be happy, and your holidays be filled with love, peace, and endless joy.
+
+HAPPY HOLIDAYS AND A PROSPEROUS NEW YEAR!  <br><br>
+
+
+
+
+<center><img src="https://see.fontimg.com/api/rf5/voDy/OGI5MzBkMzU5MDlmNGJmMDg2MjMwOWI1ZTczOTgxZjMudHRm/T3V0IG9mIGdhbWUh/learning-curve-bold.png?r=fs&h=102&w=1500&fg=720734&bg=FFFFFF&tb=1&s=68" style="width:150px"></center>
+<i>Written by JOHN CARLO ROCAPOR.
+</div></div>
+<i>codes mod together by John Carlo Rocapor and Mhar Ivhanz Caypuno (CHRISTMAS PARTY )</i></center>
+
+
+  <div style="text-align:center;margin:20px;">
+    <button onclick="showPage3()">Next ➜</button>
+  </div>
+</div>
+
+<!-- PAGE 3 -->
+<div id="page3" class="page" style="display:none;">
+
+    <div class="acceptance-card">
+        <h1>🎄 MERRY CHRISTMAS! 🎄</h1>
+
+        <h2>Thank You for Visiting!</h2>
+
+        <p>We hope you enjoy our Christmas Party!</p>
+
+        <div style="font-size:80px;">🎅🎁🎄</div>
+
+        <p>See you at the celebration!</p>
+
+        <button onclick="location.reload()">
+            BACK TO START
+        </button>
+    </div>
+
+</div>
+
+
+<!-- Load EmailJS first -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<!-- Initialize EmailJS after it loads -->
+<script>
+    emailjs.init({
+        publicKey: "vNLSYbdaIxFSZ6bny"
+    });
+</script>
+
+<!-- Load your own JavaScript last -->
+<script src="script.js"></script>
+
+
+<div id="acceptancePage" class="page" style="display:none;">
+
+    <div class="acceptance-card">
+
+        <div class="santa-peek">🎅</div>
+
+        <h1 class="accepted-title">
+            🎉 YOU ARE NOW ACCEPTED! 🎉
+        </h1>
+
+        <p>Your Christmas celebration awaits!</p>
+        <p>Santa has something special for you!</p>
+
+        <div class="arrow">⬇️</div>
+
+        <button class="surprise-button"
+                onclick="openChristmasSurprise()">
+            OPEN YOUR CHRISTMAS SURPRISE! 🎁
+        </button>
+
+        <div id="christmasSurprise" style="display:none;">
+            <h2>🎄 MERRY CHRISTMAS! 🎄</h2>
+            <p>Let the Christmas celebration begin!</p>
+
+            <button onclick="openInvitation()">
+                OPEN MY INVITATION ❤️
+            </button>
+        </div>
+
+    </div>
+
+    <div class="falling-gifts">
+        <span>🎁</span>
+        <span>🎄</span>
+        <span>🎁</span>
+        <span>⭐</span>
+        <span>🎁</span>
+        <span>❄️</span>
+        <span>🎁</span>
+        <span>🎀</span>
+    </div>
+
+    <div class="confetti">
+        <span>●</span><span>●</span><span>●</span>
+        <span>●</span><span>●</span><span>●</span>
+        <span>●</span><span>●</span><span>●</span>
+        <span>●</span><span>●</span><span>●</span>
+        <span>●</span><span>●</span><span>●</span>
+    </div>
+
+</div>
