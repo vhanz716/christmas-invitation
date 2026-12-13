@@ -1,80 +1,103 @@
 <link rel="stylesheet" href="style.css">
-<!-- ========================= -->
-<!-- PAGE 1: QUESTIONNAIRE -->
-<!-- ========================= -->
 
-<!-- QUESTIONNAIRE -->
+<!-- PAGE 1: QUESTIONNAIRE -->
 <div id="page1" class="page">
   <div class="question-card">
-    <h1> Christmas Party </h1>
+
+    <h1>🎄 Christmas Party 🎄</h1>
     <p>Please answer all questions before opening your invitation!</p>
 
     <div class="progress">
       <div id="progressBar"></div>
     </div>
-    <p id="questionNumber">Question 1 of 7</p>
+
+    <p id="questionNumber">Question 1 of 6</p>
 
     <!-- NAME -->
     <div class="step active">
-      <h3>Please Fill Out Your Name?</h3>
+      <h3>Please enter your name</h3>
       <input id="guestName" type="text"
         placeholder="Enter your name..." required>
     </div>
 
     <!-- QUESTION 1 -->
     <div class="step">
-      <h3>1. What are your thoughts about this incoming Christmas?</h3>
-      <textarea id="q1" placeholder="Write your answer..." required></textarea>
+      <h3>1. Who do you think will shine the most?</h3>
+
+      <label>Male:</label>
+      <input id="q1Male" type="text"
+        placeholder="Enter a male classmate's name..." required>
+
+      <label>Female:</label>
+      <input id="q1Female" type="text"
+        placeholder="Enter a female classmate's name..." required>
     </div>
 
     <!-- QUESTION 2 -->
     <div class="step">
-      <h3>2. What are your wish/s here in Christmas Party?</h3>
-      <textarea id="q2" placeholder="Write your wishes..." required></textarea>
+      <h3>2. Who among your classmates would you like to ask as your date?</h3>
+
+      <input id="q2" type="text"
+        placeholder="Enter your answer..." required>
     </div>
 
     <!-- QUESTION 3 -->
     <div class="step">
-      <h3>3. What are you most excited about during our Christmas Party?</h3>
-      <label><input type="radio" name="q3" value="Exchange gifts"> A. Exchange gifts</label>
-      <label><input type="radio" name="q3" value="Eating delicious food"> B. Eating delicious food</label>
-      <label><input type="radio" name="q3" value="Playing games"> C. Playing games</label>
-      <label><input type="radio" name="q3" value="Spending time with friends"> D. Spending time with friends</label>
+      <h3>3. Who will you ask for a dance?</h3>
+
+      <input id="q3" type="text"
+        placeholder="Enter your answer..." required>
     </div>
 
     <!-- QUESTION 4 -->
     <div class="step">
-      <h3>4. What is your wish for this Christmas Party?</h3>
-      <label><input type="radio" name="q4" value="More fun activities"> A. More fun activities</label>
-      <label><input type="radio" name="q4" value="Amazing prizes"> B. Amazing prizes</label>
-      <label><input type="radio" name="q4" value="Delicious food"> C. Delicious food</label>
-      <label><input type="radio" name="q4" value="Unforgettable memories"> D. Unforgettable memories</label>
+      <h3>4. Who would you like to sit beside?</h3>
+
+      <label>Seat A:</label>
+      <input id="q4A" type="text"
+        placeholder="Enter a classmate's name..." required>
+
+      <label>Seat B:</label>
+      <input id="q4B" type="text"
+        placeholder="Enter a classmate's name..." required>
     </div>
 
     <!-- QUESTION 5 -->
     <div class="step">
-      <h3>5. What activity would you like to have during the party?</h3>
-      <label><input type="radio" name="q5" value="Karaoke"> A. Karaoke</label>
-      <label><input type="radio" name="q5" value="Dance competition"> B. Dance competition</label>
-      <label><input type="radio" name="q5" value="Parlor games"> C. Parlor games</label>
-      <label><input type="radio" name="q5" value="Gift exchange"> D. Gift exchange</label>
-    </div>
+      <h3>5. What are you most excited about?</h3>
+      <p>Example: Food, friends, party, games, etc.</p>
 
-    <!-- QUESTION 6 -->
-    <div class="step">
-      <h3>6. How would you describe your Christmas spirit this year?</h3>
-      <label><input type="radio" name="q6" value="Very excited!"> A. Very excited!</label>
-      <label><input type="radio" name="q6" value="Happy and grateful"> B. Happy and grateful</label>
-      <label><input type="radio" name="q6" value="Relaxed and chill"> C. Relaxed and chill</label>
-      <label><input type="radio" name="q6" value="Just going with the flow"> D. Just going with the flow</label>
+      <textarea id="q5"
+        placeholder="Write your answer..."
+        required></textarea>
     </div>
 
     <p id="errorMessage"></p>
 
     <div class="navigation">
+      <button id="backBtn"
+        onclick="previousStep()"
+        style="display:none">Back</button>
+
+      <button id="nextBtn"
+        onclick="nextStep()">Next ➜</button>
+
+      <button id="finishBtn"
+        onclick="submitAnswers()"
+        style="display:none">Finish ❤️</button>
+    </div>
+
+    <p id="sendingMessage"></p>
+
+  </div>
+</div>
+
+
+    <p id="errorMessage"></p>
+
+    <div class="navigation">
       <button id="backBtn" onclick="previousStep()" style="display:none">Back</button>
-      <button id="nextBtn" onclick="nextStep()">Next ➜</button>
-      <button id="finishBtn" onclick="submitAnswers()" style="display:none">Finish ❤️</button>
+      <button id="nextBtn" onclick="submitAnswers()">Submit Answers 🎄</button>
     </div>
 
     <p id="sendingMessage"></p>
@@ -89,45 +112,43 @@
 <img src="https://see.fontimg.com/api/rf5/voDy/OGI5MzBkMzU5MDlmNGJmMDg2MjMwOWI1ZTczOTgxZjMudHRm/VGhlIENlbGVicmF0aW9uIQ/learning-curve-bold.png?r=fs&h=102&w=1500&fg=720734&bg=FFFFFF&tb=1&s=68" style="width:300px"><br>
 <div style="font-size:20px;line-height:1.5;font-style:italic;color:#89103A;text-align:center"><b> A SPECIAL CHRISTMAS PARTY INVITATION 
 
-YOU ARE CORDIALLY INVITED!
 
-Ho! Ho! Ho! Merry Christmas! "</b></div><br>
 
-The most wonderful and magical time of the year is finally approaching! The season of love, joy, kindness, giving, and togetherness is once again upon us. Christmas is a special time when we get to appreciate the people around us, share happiness, strengthen friendships, and create beautiful memories that we will cherish for a lifetime.<br><br>
-With the spirit of Christmas filling our hearts, we would like to warmly invite you to join us for a wonderful and unforgettable Christmas Party celebration! This special occasion is all about bringing people together, enjoying each other's company, sharing laughter, and making every moment meaningful.<br><br>
-Get ready to experience a celebration filled with excitement, entertainment, fun activities, exciting games, delicious food, wonderful surprises, and plenty of unforgettable moments! Whether you come to enjoy the games, spend time with friends, share stories, take pictures, or simply enjoy the Christmas atmosphere, we promise that this celebration will be a moment worth remembering.
+<h1>🎄 CHRISTMAS PARTY INVITATION SUMMARY</h1>
 
-Christmas reminds us that happiness does not always come from expensive gifts or grand celebrations. Sometimes, the simplest moments become the most meaningful ones. A genuine smile, a heartfelt conversation, shared laughter, and the presence of people who make our days brighter are already beautiful gifts worth celebrating.<br><br>As we gather together this Christmas, let us take a moment to appreciate everything we have experienced throughout the year. Let us be thankful for the challenges that made us stronger, the experiences that taught us valuable lessons, the friendships that gave us happiness, and the memories that made this year special.
-  May this celebration become an opportunity to forget our worries for a while, leave our stress behind, and enjoy the happiness that this season brings. Let us welcome one another with kindness, respect, positivity, and open hearts. Most importantly, let us remember that the true meaning of Christmas is not simply found in the decorations, presents, or celebrations, but in the love and happiness we share with one another.<br><br>
-So, wear your biggest smile, bring your best energy, prepare your festive spirit, and get ready to celebrate! Whether you're feeling excited about the games, looking forward to the food, or simply excited to spend time with everyone, your presence will surely add something special to this occasion.<br><br>
-We encourage everyone to participate, enjoy every activity, make new memories, capture beautiful moments, and spread the happiness that makes Christmas such a wonderful season. Let's make every laugh louder, every moment brighter, and every memory more meaningful.<br><br>
-Remember, this is not just another ordinary gathering. This is a celebration of friendship, appreciation, happiness, and the beautiful spirit of Christmas. It is a chance to come together as one, share positive energy, and create memories that we can look back on with smiles even after the holiday season has passed.
+<h2>Ho! Ho! Ho! Merry Christmas!</h2>
 
-We sincerely hope that you can join us and become part of this special celebration. Your presence matters, your happiness is welcome, and your participation will make this Christmas Party even more memorable.<br><br>
-  Let us come together to celebrate the spirit of Christmas, share laughter, enjoy delicious food, exchange gifts, and create wonderful memories that we will cherish for a long time. This celebration is not just about having fun, but also about strengthening friendships, spreading kindness, and appreciating the people who make every moment special.<br><br>
-  May this Christmas Party bring us closer together and fill our hearts with joy, love, peace, and gratitude. Let us forget our worries for a while, enjoy every moment, and make this occasion one to remember. We would be truly happy and grateful to have you celebrate with us.<br><br>
+<p>
+You are cordially invited to join us for a wonderful and unforgettable Christmas Party celebration! This special occasion is a time to share happiness, spread kindness, strengthen friendships, and appreciate the people who make our lives more meaningful.
+</p>
 
-Your presence will surely make our gathering more complete and our celebration even more unforgettable. We are excited to share this wonderful occasion with everyone, and we sincerely look forward to seeing you there.<br><br>
-Once again, you are warmly invited to join us in celebrating this special Christmas Party. We hope to see you and celebrate together!<br><br>
-May your Christmas be filled with endless blessings, peaceful moments, genuine happiness, and beautiful memories. May the coming year bring new opportunities, greater achievements, stronger friendships, and countless reasons to smile.<br><br>
+<p>
+Get ready for a celebration filled with exciting games, fun activities, delicious food, entertainment, laughter, surprises, and wonderful moments. It is a chance for everyone to relax, forget their worries, enjoy each other's company, and make new memories together.
+</p>
 
-Let's celebrate the season of giving, the magic of togetherness, and the happiness of being with one another!
+<p>
+Christmas is not just about gifts, decorations, or grand celebrations. It is about love, gratitude, generosity, friendship, and togetherness. Sometimes, the simplest moments, such as sharing laughter, having meaningful conversations, and spending time with friends, become the most unforgettable gifts of all.
+</p>
 
- THE HOLIDAY SPIRIT IS CALLING! 
+<p>
+Let us take this opportunity to appreciate the experiences, challenges, lessons, and friendships we have gained throughout the year. May this celebration bring us closer, fill our hearts with joy, and remind us of the true meaning of Christmas.
+</p>
 
- COME AND CELEBRATE WITH US! 
+<p>
+So, wear your biggest smile, bring your best energy, and prepare your festive spirit! Participate in the activities, enjoy the food, exchange gifts, capture beautiful pictures, and make every moment count.
+</p>
 
- Let's eat, laugh, play, enjoy, and make memories together!
+<p>
+<strong>Your presence will make this celebration more special and complete.</strong> We sincerely hope you can join us and become part of this memorable occasion.
+</p>
 
- YOUR PRESENCE WILL MAKE THIS CELEBRATION COMPLETE.
+<h2>🎅 LET'S EAT, LAUGH, PLAY, AND MAKE MEMORIES TOGETHER!</h2>
 
-We can't wait to celebrate this wonderful occasion with you!
+<h2><strong>MERRY CHRISTMAS, EVERYONE, AND HAPPY NEW YEAR!</strong> 🎁</h2>
 
-MERRY CHRISTMAS, EVERYONE! 
-
-May your days be merry, your hearts be happy, and your holidays be filled with love, peace, and endless joy.
-
-HAPPY HOLIDAYS AND A PROSPEROUS NEW YEAR!  <br><br>
+<p>
+May your holidays be filled with love, peace, happiness, endless blessings, and beautiful memories!
+</p>
 
 
 

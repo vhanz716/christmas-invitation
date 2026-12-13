@@ -189,3 +189,46 @@ button {
         transform: translateY(110vh) rotate(720deg);
     }
 }
+
+
+#page2 {
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+#page2 .invitation-card {
+    width: 95% !important;
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    padding: 20px 35px !important;
+    box-sizing: border-box;
+}
+
+#page2 .invitation-card p {
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+    margin: 8px 0 !important;
+}
+
+#page2 .invitation-card h1 {
+    font-size: 24px !important;
+    margin: 5px 0 10px !important;
+}
+
+#page2 .invitation-card h2 {
+    font-size: 18px !important;
+    margin: 8px 0 !important;
+}
+
+#page2 .invitation-card {
+    column-count: 2;
+    column-gap: 35px;
+}
+
+#page2 .invitation-card h1,
+#page2 .invitation-card h2,
+#page2 .invitation-card button {
+    column-span: all;
+}
